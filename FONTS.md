@@ -7,6 +7,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Archivo Narrow**. Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)  
 - **Arvo**. Copyright (c) 2010 Anton Koovit.  
 - **Barlow**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Barlow Condensed**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Barlow Condensed SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Barlow Medium**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Barlow SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
