@@ -6,7 +6,7 @@ const P2 = ([a, b]) => [mx(a), my(b)];
 for (const f of D.f) { f.n = f.n.replace(/ \((today's street line|as mapped in \d+)\)/, '').replace(/^(W |E )?4th St$/, (m, d) => `${d === 'W ' ? 'West ' : d === 'E ' ? 'East ' : ''}Fourth Street`); f.m = f.g === 'p' ? P2(f.c) : f.c.map(r => r.map(P2)); if (f.g !== 'p') { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const r of f.m) for (const [x, y] of r) { a = Math.min(a, x); b = Math.min(b, y); c = Math.max(c, x); d = Math.max(d, y); } f.bb = [a, b, c, d]; } }
 const V = D.base.filter(b => b.frame === 'valley').sort((a, b) => a.year - b.year), S = D.base.filter(b => b.frame === 'sparks').sort((a, b) => a.year - b.year), C = D.base.filter(b => b.frame === 'city').sort((a, b) => a.year - b.year);
 const F = V[0].b, MID = [(F[0] + F[2])/2, (F[1] + F[3])/2];
-let tour = 0, W = 0, H = 0, dpr = 1, s = .05, cx = MID[0], cy = MID[1], year = 1946, sel = null, ink = 0, fade = null, shown = null;
+let tour = 0, was = 0, W = 0, H = 0, dpr = 1, s = .05, cx = MID[0], cy = MID[1], year = 1946, sel = null, ink = 0, fade = null, shown = null;
 const off = new Set(), X = x => (x - cx)*s + W/2, Y = y => H/2 - (y - cy)*s, IX = x => (x - W/2)/s + cx, IY = y => cy - (y - H/2)/s;
 const imgs = new Map(), img = n => { let i = imgs.get(n); if (!i) { i = new Image(); i.onload = () => { i.ok = 1; draw(); }; i.src = `t/${n}.webp`; imgs.set(n, i); } return i.ok ? i : null; };
 const last = (L, y) => { let r = L[0]; for (const b of L) if (b.year <= y) r = b; return r; };
@@ -25,7 +25,7 @@ const under = b => b.part ? [...V].reverse().find(q => q.year < b.year && !q.par
 function pictures() { const v = last(V, year), q = last(S, year), sp = q.year <= year && q.year >= v.year && s*dpr > .16 && inFrame(q) ? q : null, c = last(C, year); return {v, sp, u: under(v), c: c.year <= year && c.year >= v.year ? c : null}; }
 const inFrame = b => X(b.b[0]) < W && X(b.b[2]) > 0 && Y(b.b[3]) < H && Y(b.b[1]) > 0;
 const live = f => { const a = f.a ?? null, b = f.b ?? 9999; if (a === null) return false; if (f.k === 'flood') return year >= a && year <= Math.max(b, a); return f.s ? year >= a - 2 && year <= b + 2 : year >= a && year <= b; };
-const on = f => (!tour || f.y === 'ours') && !off.has(f.y) && live(f) && (!f.s || s > .32);
+const on = f => (!tour || f.y === 'ours' || f.y === 'add' && year < 1920) && !off.has(f.y) && live(f) && (!f.s || s > .32);
 const path = f => { g.beginPath(); for (const r of f.m) { r.forEach(([x, y], i) => i ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y))); if (f.g === 'a') g.closePath(); } };
 const vis = f => f.g === 'p' ? (f.x = X(f.m[0]), f.v = Y(f.m[1]), f.x > -20 && f.x < W + 20 && f.v > -20 && f.v < H + 20) : X(f.bb[0]) < W && X(f.bb[2]) > 0 && Y(f.bb[3]) < H && Y(f.bb[1]) > 0;
 const DOT = {town: '#ffcf5a', river: '#9fe0ff', road: '#ff8a5c', rail: '#fff', air: '#fff', water: '#a8ecff'};
@@ -38,6 +38,7 @@ function paint() {
   seen = D.f.filter(f => on(f) && vis(f)); const z = Math.min(2.2, Math.max(.7, Math.sqrt(s/.09))); g.lineJoin = g.lineCap = 'round';
   for (const f of seen) if (f.g === 'a') {
     path(f); if (f.k === 'farm') { const un = f.z && year > 1956; if (!un) { g.fillStyle = 'rgba(74,140,58,.30)'; g.fill('evenodd'); } g.strokeStyle = `rgba(214,238,170,${un ? .6 : .42})`; g.lineWidth = un ? 1 : .7; if (un) g.setLineDash([3, 5]); g.stroke(); g.setLineDash([]); }
+    else if (f.k === 'addition') { const nu = tour ? f.a > was : f.a > year - 2; if (year < 1920) { g.fillStyle = nu ? 'rgba(196,52,24,.5)' : 'rgba(150,62,36,.24)'; g.fill('evenodd'); } g.strokeStyle = nu ? '#a81f10' : '#8a3a22'; g.lineWidth = nu ? 2.2 : 1.3; if (f.v) g.setLineDash([6, 4]); g.stroke(); g.setLineDash([]); }
     else if (f.k === 'flood') { g.fillStyle = 'rgba(32,120,196,.5)'; g.fill('evenodd'); }
     else { g.fillStyle = f.y === 'rail' ? 'rgba(255,240,214,.26)' : f.y === 'road' ? 'rgba(232,82,36,.3)' : 'rgba(255,190,60,.24)'; g.fill('evenodd'); g.strokeStyle = f.y === 'rail' ? '#fff3dc' : f.y === 'road' ? '#ff7a45' : '#ffcf5a'; g.lineWidth = 1.5; g.stroke(); }
   }
@@ -59,7 +60,7 @@ function caption(P) {
   $('#pic').innerHTML = `<b>What you are looking at.</b> ${P.c ? `${P.c.say}, ${P.c.date}. <a href="${P.c.page}" target="_blank" rel="noopener">${esc(P.c.credit)}</a>. ${P.c.note} Around it: ` : ''}${one(P.v)}.${P.sp ? ` Sparks: ${one(P.sp)}.` : ''}${P.u ? ` The faint parts were not photographed that year and are from ${P.u.year}.` : ''}`;
 }
 const esc = t => t.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const span = f => f.k === 'farm' ? `Water from ${f.a}${f.b ? `. Built up by ${f.b}` : ''}` : f.k === 'flood' ? `${f.a}` : f.y === 'ours' ? (f.a === f.b ? `${f.a}` : `${f.a} to ${f.b}`) : f.s ? '' : f.b ? (f.a === f.b ? `${f.a}` : `${f.a} to ${f.b}`) : `From ${f.a}`;
+const span = f => f.k === 'addition' ? `Laid out in ${f.a}` : f.k === 'farm' ? `Water from ${f.a}${f.b ? `. Built up by ${f.b}` : ''}` : f.k === 'flood' ? `${f.a}` : f.y === 'ours' ? (f.a === f.b ? `${f.a}` : `${f.a} to ${f.b}`) : f.s ? '' : f.b ? (f.a === f.b ? `${f.a}` : `${f.a} to ${f.b}`) : `From ${f.a}`;
 const site = u => u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0];
 function pick(f, move) {
   sel = f; const b = $('#card'); if (!f) { b.hidden = true; draw(); return; } b.hidden = false;
@@ -103,8 +104,8 @@ document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { const [l
 document.querySelectorAll('[data-lay]').forEach(b => b.onclick = () => { const k = b.dataset.lay, now = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', now); k.split(' ').forEach(x => now ? off.delete(x) : off.add(x)); draw(); list(); });
 let timer = 0; const play = $('#play'), old = $('#old'), stop = () => { clearInterval(timer); clearTimeout(tour); timer = tour = 0; play.textContent = 'Play the years'; old.textContent = 'Play the old maps'; draw(); list(); };
 // The old maps: every picture of the city in order, each held long enough to read, with the camera on the part of town it shows.
-const STEPS = [...new Set([...V, ...C].map(b => b.year))].sort((a, b) => a - b).filter(y => y < 2011 || y === 2024), VIEW = {1863: [-119.8132, 39.527, 6200], 1868: [-119.8128, 39.5268, 1500], 1882: [-119.8125, 39.5262, 6200]};
-const show = i => { const y = STEPS[i], [a, b, h] = VIEW[y] || [-119.8125, 39.5262, 4500]; setYear(y); fly(mx(a), my(b), Math.min(H/h, W/(h*.86))); for (const n of STEPS.slice(i + 1, i + 3)) for (const q of [...V, ...C]) if (q.year === n) img(q.id + '_0'); tour = i + 1 < STEPS.length ? setTimeout(show, y <= 1937 ? 3600 : 2600, i + 1) : setTimeout(stop, 2600); };
+const STEPS = [...new Set([1878, 1902, 1905, 1907, ...[...V, ...C].map(b => b.year)])].sort((a, b) => a - b).filter(y => y < 2011 || y === 2024), VIEW = {1863: [-119.8132, 39.527, 6200], 1868: [-119.8128, 39.5268, 1500], 1878: [-119.8125, 39.5275, 3400], 1882: [-119.8125, 39.5262, 6200]};
+const show = i => { const y = STEPS[i], [a, b, h] = VIEW[y] || [-119.8125, 39.5262, 4500]; was = STEPS[i - 1] || 0; setYear(y); fly(mx(a), my(b), Math.min(H/h, W/(h*.86))); for (const n of STEPS.slice(i + 1, i + 3)) for (const q of [...V, ...C]) if (q.year === n) img(q.id + '_0'); tour = i + 1 < STEPS.length ? setTimeout(show, y <= 1937 ? 3600 : 2600, i + 1) : setTimeout(stop, 2600); };
 old.onclick = () => { if (tour) return stop(); stop(); old.textContent = 'Stop'; const i = STEPS.findIndex(y => y > year); tour = 1; show(year > 1859 && year < 1946 && i > 0 ? i : 0); if (innerWidth < 900) cv.scrollIntoView({block: 'nearest', behavior: still ? 'auto' : 'smooth'}); };
 play.onclick = () => { if (timer) return stop(); stop(); if (year >= 2024) setYear(1859); play.textContent = 'Stop'; timer = setInterval(() => { if (year >= 2024) return stop(); setYear(year + 1, true); }, 190); };
 $('#yr').addEventListener('input', e => { if (timer || tour) stop(); setYear(+e.target.value); });
