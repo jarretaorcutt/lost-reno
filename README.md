@@ -4,6 +4,14 @@
 
 Seventeen places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
+## What this is for
+
+The goal is to rebuild spaces that are gone, the nostalgia people carry for them, and the memory of the times they belonged to. It is an independent personal history project. It does not speak for any employer, agency or organization, it is not connected with any owner, brand or family, and nobody makes money from it.
+
+The 3D models, renderings and films are reconstructions, made by computer with the help of AI tools from photographs, maps and records. They are not surveys or plans. The histories come from the sources linked beside them, which can be wrong. If something is wrong or unfair, or a picture is yours and you want it credited differently or taken down, open an issue. [About this archive](about.html) says all of this in full.
+
+## The places
+
 | Place | Open | What is inside |
 | --- | --- | --- |
 | Virginia & Truckee Railroad Shops, Carson City | 1873 to 1991 | The stone enginehouse in 1882, the machine shop, the eleven doors |
