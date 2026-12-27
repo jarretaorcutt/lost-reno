@@ -112,3 +112,6 @@ $('#yr').addEventListener('input', e => { if (timer || tour) stop(); setYear(+e.
 $('#ticks').innerHTML = [...new Set([...V, ...C].map(b => b.year))].map(y => `<i style="left:${(y - 1859)/165*100}%"${V.find(b => b.year === y && /photo/.test(b.kind)) ? '' : ' class="m"'}></i>`).join('') + [1860, 1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020].map(y => `<span style="left:${(y - 1859)/165*100}%">${y}</span>`).join('');
 new ResizeObserver(() => { W = cv.clientWidth; H = cv.clientHeight; dpr = Math.min(2, devicePixelRatio || 1); cv.width = W*dpr; cv.height = H*dpr; keep(); draw(); list(); }).observe(cv);
 const q = new URLSearchParams(location.hash.slice(1)); W = cv.clientWidth; H = cv.clientHeight; s = minS(); if (W < 700) { cx = mx(-119.79); cy = my(39.529); s *= 1.05; } keep(); setYear(+q.get('y') || 1946); document.fonts?.ready.then(draw);
+window.fuller?.($('.app'), $('#full'));
+document.querySelectorAll('.tog button').forEach(b => b.onclick = () => { const a = $('.app'), on = a.dataset.t !== b.dataset.t; on ? a.dataset.t = b.dataset.t : delete a.dataset.t; document.querySelectorAll('.tog button').forEach(x => x.setAttribute('aria-pressed', on && x === b)); });
+$('.go').addEventListener('click', e => { if (e.target.closest('button') && $('.app').dataset.t === 'go') $('.tog [data-t=go]').click(); });

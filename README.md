@@ -62,4 +62,4 @@ If a picture is yours and you want it credited differently or taken down, open a
 
 If you were there and have a photograph, a menu or a memory, [open an issue](https://github.com/jarretaorcutt/lost-reno/issues) and tell us.
 
-An independent remembrance, not connected with the owners of any of these places, past or present.
+By Jarret Orcutt. A personal, independent project, made as a service to the community, these towns and the state of Nevada. Not connected with any owner, brand, employer, agency or family. Every page is listed on the [site map](https://jarretaorcutt.github.io/lost-reno/sitemap.html).

@@ -1,0 +1,11 @@
+/* the last thing on every page: a few words about the place, whose work this is, and the way to everywhere else */
+.keep{margin:0 0 clamp(26px,3vw,44px);padding:0;background:none;color:inherit}
+.keep .kp{font-size:clamp(20px,1.75vw,28px);line-height:1.5;max-width:40em;margin:0 0 .8em;padding:0;text-align:left;text-wrap:pretty}
+.keep .kp.k{font-size:clamp(17px,1.3vw,21px);opacity:.92}
+.keep p.by{font-size:clamp(17px,1.2vw,19px);line-height:1.5;margin:1.3em 0 0;max-width:none}.keep .by b{display:block;font-weight:700;font-size:clamp(23px,2vw,32px);line-height:1.25;margin-bottom:2px}
+.keep nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:26px clamp(20px,4vw,64px);margin:clamp(24px,3vw,40px) 0 0;padding:clamp(20px,2.4vw,30px) 0 0;border-top:2px solid currentColor;overflow:visible;position:static;background:none;height:auto;white-space:normal}
+.keep nav div{min-width:0}.keep nav b{display:block;font-size:17px;margin:0 0 6px;font-weight:700}
+.keep nav a{display:block;width:fit-content;max-width:100%;padding:7px 0;margin:0;font-size:17px;line-height:1.35;color:inherit;background:none;border:0;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;letter-spacing:0;text-transform:none;font-weight:400;min-height:0;height:auto}
+.keep nav a:hover,.keep nav a:focus-visible{text-decoration-thickness:3px}
+.keep.in nav{grid-template-columns:1fr;gap:18px}.keep.in{margin:28px 0 14px}.keep.in .kp{font-size:18px}
+@media(max-width:560px){.keep nav div:nth-child(3){grid-column:1/-1;columns:2;column-gap:18px}.keep nav div:nth-child(3) b{column-span:all}.keep nav a{break-inside:avoid}.keep.in nav div{columns:1;grid-column:auto}.keep nav{grid-template-columns:1fr 1fr;gap:24px 18px}.keep nav a{padding:9px 0;font-size:16px}}

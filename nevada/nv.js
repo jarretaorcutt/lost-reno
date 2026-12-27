@@ -83,3 +83,4 @@ $('#q').oninput = () => { group = null; list(); }; $('#co').onchange = () => { g
 addEventListener('keydown', e => { if (e.key === 'Escape' && sel) shut(); });
 { const h = [...Array(HIGH - LOW + 1)].map((_, i) => P.filter(p => lit(p, LOW + i)).length), M = Math.max(...h), w = h.length; $('#yr').style.setProperty('--bars', `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} 100' preserveAspectRatio='none'><path fill='#2a3a66' d='M0 100${h.map((v, i) => `V${100 - v/M*96}H${i + 1}`).join('')}V100Z'/></svg>`)}")`); }
 new ResizeObserver(size).observe(cv.parentElement); size(); await document.fonts.ready; set(1907); const h = P.find(p => p.id === location.hash.slice(1)); if (h) open(h); else list();
+window.fuller?.($('.app'), $('#full'));

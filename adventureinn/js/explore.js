@@ -1,5 +1,6 @@
 import {createScene, lodge, aerial} from './scene.js';
 import {showStory, openSide} from './side.js';
+import './view.js';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const press = (list, b) => list.forEach(x => x.setAttribute('aria-pressed', x === b));
 const PINS = [['Lobby and Hotel Desk', 'rooms/lobby.html', lodge(12.5, .5, 2.7)], ['Honeymoon Suite', 'rooms/honeymoon.html', lodge(9.5, .4, 7)], ['Waterfall Chapel', 'rooms/waterfall-chapel.html', lodge(19.4, -11.4, 3)], ['Candlelight chapel', 'rooms/candlelight-chapel.html', lodge(3, -9, 4.2)],

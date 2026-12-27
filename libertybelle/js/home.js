@@ -1,4 +1,5 @@
 import {showStory} from './side.js';
+import './view.js';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const press = (list, b) => list.forEach(x => x.setAttribute('aria-pressed', x === b));
 const coarse = matchMedia('(pointer:coarse)').matches;

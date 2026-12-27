@@ -1,5 +1,6 @@
 // Runs a building page. The page's <script id="cfg" type="application/json"> says what is in it.
 import {showStory} from './side.js';
+import './view.js';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], cfg = JSON.parse($('#cfg').textContent);
 const press = (list, b) => list.forEach(x => x.setAttribute('aria-pressed', x === b)), coarse = matchMedia('(pointer:coarse)').matches;
 

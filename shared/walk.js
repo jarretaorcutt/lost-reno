@@ -37,6 +37,7 @@ $('#tog').onclick = () => open(document.body.classList.contains('closed')); $('#
 const plan = $('#plan'); plan.addEventListener('click', e => { const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(plan.getScreenCTM().inverse()); let b = null, m = 1e9; for (const [k, s] of Object.entries(S)) { const d = Math.hypot(s.my - p.x, s.mx - p.y); if (d < m) { m = d; b = k; } } if (b) go(b); });
 $('#jump').onchange = e => { if (e.target.value) go(e.target.value); e.target.value = ''; cv.focus({focusVisible: false}); };
 new ResizeObserver(size).observe(cv);
+window.fuller?.(document.body, $('#full')); $('#mapb').onclick = e => e.currentTarget.setAttribute('aria-pressed', document.body.classList.toggle('mapped'));
 const want = location.hash.slice(1), start = S[want] ? want : D.start; if (innerWidth < 800) open(false);
 await go(start, true); document.body.classList.add('ready');
 $('#enter').onclick = async () => { $('#door').classList.add('gone'); cv.focus({focusVisible: false}); document.body.classList.add('in'); $('#enter').disabled = true; const blink = [.1, .55, .15, .7, .3, 1]; if (!calm) for (let i = 1; i < blink.length; i++) await ease(i === blink.length - 1 ? 700 : 90, (a => u => { lit = a + (blink[i] - a) * u; })(blink[i - 1])); lit = 1; draw(); setTimeout(() => { $('#door').hidden = true; }, 900); };
