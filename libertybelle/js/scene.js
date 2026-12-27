@@ -65,7 +65,7 @@ export async function createScene(canvas, {time = 'day', view = 'street', contro
   bulb(at(5.6, -.7, 2.3), '#ffb264', 13, 9); bulb(at(-4.2, -4.2, 4.3), '#fff0c8', 34, 22); bulb(at(5.9, 7, 8.4), '#ffb070', 26, 18);
 
   const draco = new DRACOLoader().setDecoderPath(BASE + 'vendor/three/draco/');
-  const file = await new GLTFLoader().setDRACOLoader(draco).loadAsync(BASE + 'models/liberty-belle.glb', e => onProgress?.(e.loaded / 9.2e5));
+  const file = await new GLTFLoader().setDRACOLoader(draco).loadAsync(BASE + 'models/liberty-belle.glb', e => onProgress?.(e.loaded / 1.572e6));
   draco.dispose();
   const model = file.scene, glowing = new Map();
   model.traverse(o => {
