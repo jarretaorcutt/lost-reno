@@ -19,7 +19,7 @@ const LOOK = {
 };
 
 export async function createScene(canvas, cfg, {time = 'day', view, controls = false, drift = true, inPage = false, onProgress} = {}) {
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, R = cfg.reach || 34;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, R = cfg.reach || 34, floor = cfg.floor || 0;
   const VIEWS = Object.fromEntries(Object.entries(cfg.views).map(([k, v]) => [k, {at: V(v.at), to: V(v.to), tall: v.tall && V(v.tall), slim: v.slim && V(v.slim), hide: v.hide}]));
   const look = {day: {...LOOK.day, ...cfg.look?.day}, night: {...LOOK.night, ...cfg.look?.night}};
   const renderer = new THREE.WebGLRenderer({canvas, antialias: false, powerPreference: 'high-performance'});
@@ -93,7 +93,7 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
     },
     go(name, instant = still) {
       const v = VIEWS[name]; if (!v) return; const swap = () => setEra(v.hide); const wide = camera.aspect < 1 ? 1 + (1 - camera.aspect) * .75 : 1;
-      const to = camera.aspect < 1 && v.tall ? v.tall : v.to, at = to.clone().add(v.at.clone().sub(to).multiplyScalar(wide)); at.y = v.tall ? v.at.y : Math.max(1.4, at.y); if (camera.aspect < 1 && v.slim) at.copy(v.slim);
+      const to = camera.aspect < 1 && v.tall ? v.tall : v.to, at = to.clone().add(v.at.clone().sub(to).multiplyScalar(wide)); at.y = v.tall ? v.at.y : Math.max(floor + 1.4, at.y); if (camera.aspect < 1 && v.slim) at.copy(v.slim);
       if (instant) { swap(); camera.position.copy(at); aim.copy(to); move = null; } else move = {p0: camera.position.clone(), a0: aim.clone(), p1: at, a1: to.clone(), t: 0, swap};
       home.copy(at); if (orbit && instant) orbit.target.copy(aim); if (instant) { camera.lookAt(aim); api.render(); }
     },
@@ -108,7 +108,7 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
   api.resize(); api.go(view, true);
   if (controls) {
     orbit = new OrbitControls(camera, canvas); Object.assign(orbit, {enableDamping: !still, dampingFactor: .08, minDistance: 2.5, maxDistance: cfg.maxDistance || 70, maxPolarAngle: 1.555, zoomSpeed: .7}); orbit.target.copy(aim);
-    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(.4, orbit.target.y); camera.position.y = Math.max(.9, camera.position.y); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
+    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(floor + .4, orbit.target.y); camera.position.y = Math.max(floor + .9, camera.position.y); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
     // inside a page: the wheel scrolls the page until the model is clicked, and a vertical swipe still scrolls
     if (inPage) { orbit.enableZoom = false; canvas.style.touchAction = 'pan-y'; canvas.addEventListener('pointerdown', () => orbit.enableZoom = true); canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') orbit.enableZoom = false; }); }
   }
