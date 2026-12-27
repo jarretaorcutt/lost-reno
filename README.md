@@ -36,7 +36,7 @@ The 3D models, renderings and films are reconstructions, made by computer with t
 | East Fourth Street | 1868 to now | Neon motels, breweries, streetcars, U.S. 40 |
 | The freeway | 1957 to 1974 | The hearings, the route, the houses, the trench |
 | Downtown Reno | 1868 to 1994 | 287 old photographs by street and decade, with the history block by block |
-| The map | 1859 to 2024 | Survey plats and aerial photographs lined up, with ditches, farms, floods, rails, runways, highways and about a thousand places |
+| The map | 1859 to 2024 | Survey plats, the 1868 town plat, city maps of 1920 to 1937 and aerial photographs lined up, with ditches, farms, floods, rails, runways, highways and about a thousand places |
 
 The front page is a street with all seventeen on it. Move the year slider to see which were open.
 
