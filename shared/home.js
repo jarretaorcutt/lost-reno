@@ -34,7 +34,7 @@ if (cfg.rooms) {
 
 // the building
 let make; const load = $('#load'), start = cfg.start || 'day';
-try {
+if ($('#live')) try {
   const slow = setTimeout(() => load.hidden = false, 1200);
   make = (await import('./scene.js')).createScene;
   const s = await make($('#live'), cfg.scene, {view: 'hero', time: start, onProgress: p => load.textContent = `Loading the building, ${Math.min(99, Math.round(p * 100))}%`});
@@ -45,6 +45,7 @@ new IntersectionObserver(async (e, o) => {
   if (!e[0].isIntersecting) return;
   o.disconnect(); const l = $('#oload');
   try {
+    make ??= (await import('./scene.js')).createScene;
     const c = $('#orbit'), s = await make(c, cfg.scene, {controls: true, inPage: true, time: start, view: $('#views button').dataset.v});
     c.classList.add('on'); l.textContent = coarse ? 'Drag to turn. Pinch to zoom.' : 'Drag to turn. Click, then scroll to zoom.'; setTimeout(() => l.hidden = true, 5000);
     $$('#views button').forEach(b => b.onclick = () => { press($$('#views button'), b); s.go(b.dataset.v); showStory('#s2', b.dataset.v); });
