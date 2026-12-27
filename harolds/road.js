@@ -2,11 +2,13 @@
 (() => {
   // fuller(box, button): real full screen where the browser has it, and the whole window where it does not (iPhones). Adds .fs to the box while it is on.
   window.fuller = (box, btn, {small = 'Leave', done} = {}) => {
-    const words = btn.textContent, can = document.fullscreenEnabled && box.requestFullscreen; let fake = false;
-    const say = on => { box.classList.toggle('fs', on); box.classList.toggle('fill', on && fake); document.documentElement.classList.toggle('filled', on && fake); btn.innerHTML = on ? '<span class="w">Leave full screen</span><span class="n">' + small + '</span>' : words; btn.setAttribute('aria-pressed', on); if (!on) delete box.dataset.open; done?.(on); };
+    const words = btn.textContent, can = document.fullscreenEnabled && box.requestFullscreen; let fake = false, y = 0;
+    // the page keeps its height while the box is out of it, and you come back to the spot you left
+    const hold = () => { y = scrollY; if (box !== document.body) box.parentElement.style.minHeight = box.parentElement.offsetHeight + 'px'; }, back = () => { if (box === document.body) return; box.parentElement.style.minHeight = ''; const g = () => scrollTo({top: y, behavior: 'instant'}); g(); requestAnimationFrame(() => { g(); setTimeout(g, 80); }); };
+    const say = on => { box.classList.toggle('fs', on); box.classList.toggle('fill', on && fake); document.documentElement.classList.toggle('filled', on && fake); btn.innerHTML = on ? '<span class="w">Leave full screen</span><span class="n">' + small + '</span>' : words; btn.setAttribute('aria-pressed', on); if (!on) { delete box.dataset.open; back(); } done?.(on); };
     const shut = () => { if (fake) { say(fake = false); btn.focus({preventScroll: true}); } };
     const fill = () => { fake = true; history.pushState({...history.state, full: 1}, ''); say(true); };
-    btn.onclick = () => { if (document.fullscreenElement === box) document.exitFullscreen(); else if (fake) history.back(); else if (can) box.requestFullscreen({navigationUI: 'hide'}).catch(fill); else fill(); };
+    btn.onclick = () => { if (document.fullscreenElement === box) document.exitFullscreen(); else if (fake) history.back(); else if (hold(), can) box.requestFullscreen({navigationUI: 'hide'}).catch(fill); else fill(); };
     document.addEventListener('fullscreenchange', () => { const on = document.fullscreenElement === box; if (!fake && on !== box.classList.contains('fs')) say(on); });
     addEventListener('popstate', shut); addEventListener('keydown', e => { if (e.key === 'Escape' && fake && !document.querySelector('dialog[open]')) history.back(); });
   };

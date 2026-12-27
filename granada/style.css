@@ -68,3 +68,4 @@ body{font-size:18.5px;line-height:1.55}h1{letter-spacing:.02em;line-height:1;col
 .crown.on circle,.crown.on i{animation:lit .5s calc(var(--k)*.13s + .3s) both}.crown.on .t{--c:#5fd0b4}.crown.on .g{--c:#7fe08a}.crown.on .w{--c:#ffe4a0}.crown.on circle{--c:#ffe4a0}.crown.on circle.t{--c:#59cdd0}.crown.on circle.g{--c:#8be08c}
 @keyframes lit{0%{fill:#38474a;color:#38504f;text-shadow:none}40%{fill:#fff;color:#fff}100%{fill:var(--c,#ffe4a0);color:#ffe6a6;text-shadow:0 0 24px rgba(255,190,90,.6)}}
 @media(prefers-reduced-motion:reduce){.crown.on circle,.crown.on i{animation-duration:.01s;animation-delay:0s}}
+.b-arch h1{color:var(--head);text-shadow:none}

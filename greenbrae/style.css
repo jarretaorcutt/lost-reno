@@ -74,3 +74,4 @@ body{font-size:19px;line-height:1.55}h1{font-weight:800;letter-spacing:.02em;lin
 @media(max-width:700px){.dial button{font-size:16px;padding:12px 0;min-width:36px}.say p{font-size:19px}.say{min-height:8em}.air{margin-inline:-6px}#rw{stroke-width:8}#plane{--k:1.7}}
 @media(prefers-reduced-motion:reduce){.air img{transition:none}}
 .strip h2{margin-bottom:.45em}@media(max-width:700px){.nw{font-size:15px;right:9px;top:auto;bottom:10px}}
+.b-arch h1{color:var(--head);text-shadow:none}

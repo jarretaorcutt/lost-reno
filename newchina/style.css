@@ -66,3 +66,4 @@ body{line-height:1.6}h1{line-height:.98;letter-spacing:.01em;color:#fff0d6;text-
 .sign{padding:clamp(20px,4vw,52px) clamp(14px,5vw,70px);background:linear-gradient(#e4d3b0,#efe3c8)}.sign svg{display:block;width:100%;height:auto;overflow:visible}.sign .edge{fill:#fff4dc;stroke:#fff4dc;stroke-width:7;stroke-linejoin:round;filter:drop-shadow(3px 7px 0 rgba(90,50,40,.4))}.sign .face{fill:#a5121a;stroke:#a5121a;stroke-width:.6}.sign .b{fill:none;stroke:#d9998a;stroke-width:4.4;stroke-linecap:round}
 .sign.on .b{animation:chase 1.6s steps(1,end) infinite}.sign.on .b1{animation-delay:.4s}.sign.on .b2{animation-delay:.8s}.sign.on .b3{animation-delay:1.2s}@keyframes chase{0%,74%{stroke:#ffe9a8}75%,100%{stroke:#c9665a}}.sign.lit .b{stroke:#ffe9a8;animation:none}
 @media(prefers-reduced-motion:reduce){.sign .b{animation:none!important;stroke:#ffe9a8}}
+.b-arch h1{color:var(--head);text-shadow:none}
