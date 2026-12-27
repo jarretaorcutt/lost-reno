@@ -1,0 +1,57 @@
+# Reno's lost buildings
+
+**[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
+
+Seventeen places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+
+| Place | Open | What is inside |
+| --- | --- | --- |
+| Virginia & Truckee Railroad Shops, Carson City | 1873 to 1991 | The stone enginehouse in 1882, the machine shop, the eleven doors |
+| Sparks Shops, downtown Sparks | 1904 to 1957 | The roundhouse, the turntable, the yard, the houses of the Reserve |
+| Sparks High School, 15th Street | 1918 to about 1953 | The five arches, the sunken gym, the hall |
+| Greenbrae Airfield, Sparks | 1946 to about 1954 | Two dirt runways, the hangar, the parked planes |
+| Moana Springs, south of Reno | 1905 to 1957 | The bath house in 1910, the plunge, the end of the streetcar line |
+| The fight arena, East Fourth Street | July 4, 1910 | The pine bowl on the day of Johnson and Jeffries |
+| The Granada, West First Street | 1916 to 1993 | The front of 1926 and its peacock sign, the house, the theater of 1954 |
+| The Willows, west of Reno | about 1931 | The road house, the bar, the dance floor |
+| New China Club, Lake Street | 1952 to the early 1970s | The front on a Keno Queen day in 1960, the games, the lunch counter, the band |
+| Cal Neva Lodge, Crystal Bay | 1920s to 2013 | The lodge as it stood in summer 1962, the Celebrity Room, the Circle Bar, the Indian Room, the pool |
+| Ponderosa Ranch, Incline Village | 1967 to 2004 | The ranch house, Hop Sing's kitchen, the saloon, the whole western town |
+| The Mapes, downtown | 1947 to 1982 | Twelve floors, the Sky Room, its stage and long bar, the casino, the bridge |
+| Harolds Club, downtown | 1935 to 1995 | The mural, the Silver Dollar Bar, the gun room, a twenty-one table |
+| The Little Nugget, downtown | 1954 to 2020 | The front, the slot aisle, the casino bar, the diner in the back, Fulton Alley |
+| Park Lane Mall, South Virginia Street | 1965 to 2007 | The road sign, the entrances, the concourse, the clock court |
+| Liberty Belle, South Virginia Street | 1958 to 2006 | The saloon, the dining room, the attic of slot machines |
+| Adventure Inn, South Virginia Street | 1991 to 2008 | The grounds, the theme rooms, the 1992 television commercials |
+| The Truckee River | before 1844 to now | The floods, the bridges, Belle Isle, the fish people and the trout |
+| Ditches and farms | 1861 to the 1970s | Who dug, who farmed, and the fields under the streets |
+| East Fourth Street | 1868 to now | Neon motels, breweries, streetcars, U.S. 40 |
+| The freeway | 1957 to 1974 | The hearings, the route, the houses, the trench |
+| Downtown Reno | 1868 to 1994 | 287 old photographs by street and decade, with the history block by block |
+| The map | 1859 to 2024 | Survey plats and aerial photographs lined up, with ditches, farms, floods, rails, runways, highways and about a thousand places |
+
+The front page is a street with all seventeen on it. Move the year slider to see which were open.
+
+## Look at it on your own computer
+
+The pages load 3D models, so they need a small web server. In this folder, run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000 in a browser.
+
+## Whose pictures these are
+
+This is a history archive of Northern Nevada. It exists to remember these places, not to make money.
+
+The photographs, film frames, postcards and clippings belong to the people and archives who made or kept them. Each one is credited beside the picture with a link to where it comes from, and all of them are listed on the [photo credits page](credits.html) and in [credits.csv](credits.csv). They are shown for historical documentation and are not covered by any license in this repository. Where nobody has put a name to the photographer yet, the credit says so and says where the picture was found.
+
+The 3D models, renderings, page design and text were made for this project.
+
+If a picture is yours and you want it credited differently or taken down, open an issue.
+
+If you were there and have a photograph, a menu or a memory, [open an issue](https://github.com/jarretaorcutt/lost-reno/issues) and tell us.
+
+An independent remembrance, not connected with the owners of any of these places, past or present.

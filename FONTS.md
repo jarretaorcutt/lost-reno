@@ -1,0 +1,43 @@
+# Typefaces
+
+The type on these pages comes from open font families. Each stays under its own license: the SIL Open Font License 1.1 (https://openfontlicense.org), except Smokum and Yellowtail, which are under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+- **Alfa Slab One**. Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name "Alfa Slab".  
+- **Archivo Black**. Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)  
+- **Archivo Narrow**. Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)  
+- **Arvo**. Copyright (c) 2010 Anton Koovit.  
+- **Barlow**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Barlow Condensed SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Barlow Medium**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Barlow SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Bevan**. Copyright 2016 The Bevan Project Authors (https://github.com/googlefonts/BevanFont)  
+- **Bitter Thin**. Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)  
+- **Bowlby One**. Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Names "Bowlby" "Bowlby One" and "Bowlby One SC". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL  
+- **Bungee**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
+- **Bungee Inline**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
+- **Caprasimo**. Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).  
+- **Courier Prime**. Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).  
+- **Domine**. Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)  
+- **Federo**. Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org. All rights reserved.  
+- **Figtree Light**. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)  
+- **Graduate**. Copyright 2012 The Graduate Project Authors (https://github.com/etunni/graduate) with Reserved Font Name "Graduate"  
+- **IM FELL English**. © 2007 Igino Marini (www.iginomarini.com) With Reserved Font Name IM FELL English Roman  
+- **Josefin Sans Thin**. Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".  
+- **Jost**. Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)  
+- **Kaushan Script**. Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Igino Marini. (www.ikern.com|mail@iginomarini.com), with Reserved Font Name Kaushan Script.  
+- **Lato**. Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL).  
+- **Libre Franklin Thin**. Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)  
+- **Limelight**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Limelight. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
+- **Lobster**. Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name "Lobster".  
+- **Old Standard TT**. Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)  
+- **Oswald**. Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)  
+- **Overpass**. Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)  
+- **Righteous**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"  
+- **Rye**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Rye. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
+- **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
+- **Smokum**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
+- **Vollkorn**. Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)  
+- **Work Sans**. Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)  
+- **Yellowtail**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
+- **Zilla Slab**. Copyright 2017, The Mozilla Foundation  
+- **Zilla Slab SemiBold**. Copyright 2017, The Mozilla Foundation  
