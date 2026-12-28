@@ -42,6 +42,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
 - **Smokum**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
 - **Special Elite**. Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
+- **Ultra**. Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
 - **UnifrakturMaguntia**. Copyright (c) 2010 j. 'mach' wust with Reserved Font Name UnifrakturMaguntia. Copyright (c) 2009 Peter Wiegel. This Font Software is licensed under the SIL Open Font License, Version 1.1.  
 - **Vollkorn**. Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)  
 - **Work Sans**. Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)  
