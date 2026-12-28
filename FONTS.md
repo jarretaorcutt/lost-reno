@@ -35,6 +35,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Overpass**. Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)  
 - **Pacifico**. Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)  
 - **Pirata One**. Copyright (c) 2012, Rodrigo Fuenzalida, Nicolas Massi (www.taip.com.ar / abc.taip.com.ar), with Reserved Font Name 'Pirata'  
+- **Playball**. Copyright 2011 The Playball Project Authors (https://github.com/googlefonts/play-ball)  
 - **Righteous**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"  
 - **Rye**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Rye. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
