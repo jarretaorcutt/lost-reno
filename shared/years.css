@@ -1,0 +1,26 @@
+/* One spot, year by year. Without the script, or for people who ask for less motion, this is a plain column of pictures. */
+.yrs{--hi:#ffd98a;--dk:#0f2c34;background:var(--dk);color:#fff6e2;position:relative}
+.yrs figure{margin:0;padding:clamp(28px,5vw,64px) max(5vw,18px);max-width:1220px;margin-inline:auto}.yrs figure>i{display:none}
+.yrs figure>img{width:100%;height:auto;display:block}
+.yrs figcaption{padding-top:16px}.yrs .y{display:block;font:400 clamp(40px,6vw,84px)/1 var(--show);color:var(--hi)}
+.yrs .t{display:block;font-size:clamp(19px,1.7vw,24px);line-height:1.4;margin:8px 0 0;max-width:40em;text-wrap:pretty}
+.yrs .c{display:block;font-size:14.5px;line-height:1.45;margin-top:8px;opacity:.86}.yrs .c a{color:inherit;display:inline-block;padding:4px 0}
+.yrs .rail,.yrs .cue{display:none}
+.yrs.go .stage{position:sticky;top:var(--bar-h,64px);height:calc(100svh - var(--bar-h,64px));min-height:440px;overflow:hidden;background:var(--dk);isolation:isolate}
+.yrs.go figure{position:absolute;inset:0;padding:0;max-width:none;display:none}.yrs.go figure.on{display:block}
+.yrs.go figure>i{display:block;position:absolute;inset:-6% -18%;background:center/cover}
+.yrs.go figure>img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform,opacity;
+ -webkit-mask:linear-gradient(90deg,#0000,#000 var(--fe,4%),#000 calc(100% - var(--fe,4%)),#0000),linear-gradient(#0000,#000 var(--fe,4%),#000 calc(100% - var(--fe,4%)),#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 var(--fe,4%),#000 calc(100% - var(--fe,4%)),#0000),linear-gradient(#0000,#000 var(--fe,4%),#000 calc(100% - var(--fe,4%)),#0000);mask-composite:intersect}
+.yrs.go figure[data-show]>img{-webkit-mask:none;mask:none}  /* from above a picture can be ten times the screen, and a mask that size is slow */
+.yrs.go .stage::after{content:"";position:absolute;inset:50% 0 0;z-index:40;pointer-events:none;background:linear-gradient(#0a1e2400,#0a1e24a8 50%,#0a1e24ee)}
+.yrs.go .words{position:absolute;z-index:50;left:max(5vw,18px);right:max(5vw,18px);bottom:80px;text-shadow:0 1px 10px #0a1e24;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(20px,2.6vw,44px);align-items:center}
+.yrs.go .words>.y{font-size:clamp(50px,6.6vw,112px);line-height:1;white-space:nowrap}
+.yrs.go .words>div{display:grid}.yrs.go figcaption{grid-area:1/1;align-self:center;padding:0;visibility:hidden;opacity:0}.yrs.go figcaption .y{display:none}.yrs.go .t{margin:0}.yrs.go .c{margin-top:4px}
+.yrs.go .rail{display:flex;position:absolute;z-index:60;left:max(5vw,18px);right:max(5vw,18px);bottom:16px;margin:0;padding:0;list-style:none}
+.yrs .rail li{flex:1;min-width:0}.yrs .rail a{display:block;height:56px;position:relative;text-decoration:none;font-size:14px;line-height:1;color:#fff6e2;opacity:.8;white-space:nowrap}
+.yrs .rail a::before{content:"";position:absolute;left:0;right:3px;top:16px;height:4px;background:#fff6e2;opacity:.4}.yrs .rail a span{position:absolute;left:0;top:30px}
+.yrs .rail a:hover,.yrs .rail a[aria-current]{opacity:1}.yrs .rail a:hover::before{opacity:.8}.yrs .rail a[aria-current]::before{background:var(--hi);opacity:1}.yrs .rail a[aria-current] span{color:var(--hi);font-weight:700}
+.yrs .rail a:focus-visible{outline:3px solid var(--hi);outline-offset:-2px}
+@media(max-width:900px){.yrs .rail a span{display:none}.yrs.go .words{bottom:62px;grid-template-columns:minmax(0,1fr);row-gap:6px}.yrs.go .words>div{min-height:5em}.yrs.go figcaption{align-self:start}.yrs.go .rail{bottom:6px}.yrs .rail a{height:48px}.yrs.go .stage::after{inset:42% 0 0}}
+@media(max-width:600px){.yrs.go .words>div{min-height:9.6em}}
+@media(max-height:560px){.yrs.go .words{bottom:52px;grid-template-columns:auto minmax(0,1fr)}.yrs.go .words>div{min-height:0}.yrs.go figcaption{align-self:center}.yrs.go .t{font-size:16px;line-height:1.3}.yrs.go .stage{min-height:0}.yrs.go .words>.y{font-size:44px}.yrs.go .c{display:none}}
