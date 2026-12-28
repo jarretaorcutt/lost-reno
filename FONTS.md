@@ -17,6 +17,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Bungee**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
 - **Bungee Inline**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
 - **Caprasimo**. Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).  
+- **Cinzel Decorative**. Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'  
 - **Courier Prime**. Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).  
 - **Domine**. Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)  
 - **Federo**. Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org. All rights reserved.  
@@ -40,6 +41,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Rye**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Rye. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
 - **Smokum**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
+- **Special Elite**. Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
 - **UnifrakturMaguntia**. Copyright (c) 2010 j. 'mach' wust with Reserved Font Name UnifrakturMaguntia. Copyright (c) 2009 Peter Wiegel. This Font Software is licensed under the SIL Open Font License, Version 1.1.  
 - **Vollkorn**. Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)  
 - **Work Sans**. Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)  
