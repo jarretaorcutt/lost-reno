@@ -2,7 +2,7 @@
 
 **[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
 
-Seventeen places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+Thirty places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
 ## What this is for
 
@@ -39,6 +39,19 @@ The 3D models, renderings and films are reconstructions, made by computer with t
 | The map | 1859 to 2024 | Survey plats, the 1868 town plat, city maps of 1920 to 1937 and aerial photographs lined up, with ditches, farms, floods, rails, runways, highways and about a thousand places |
 
 The front page is a street with all seventeen on it. Move the year slider to see which were open.
+| Club Harlem | 1948 to 1977 | The stars finished their shows in the big rooms, where they were not allowed to sit down for a drink. Then they walked over to Bill Bailey's, where the door was open, and played until morning. |
+| The Primadonna | 1955 to 1979 | Five giant showgirls in five lighted arches, two stories over the sidewalk. Nobody who rode down Virginia Street in the back seat of a car ever forgot them. Two people in Reno are still looking for the tallest one. |
+| The Horseshoe Club | 1956 to 1995 | It had no front doors. You were walking down Virginia Street, and then you were standing on a black carpet covered with red horseshoes, with a nickel in your hand and dinner upstairs for $1.18. |
+| The Nevada Club | 1946 to 1997 | Chrome slot machines, a checkered floor, a roulette wheel with only one zero, and a sandwich people remembered for fifty years. On a Thursday night in 1953 somebody walked in with a movie camera. |
+| The Mizpah Hotel | 1922 to 2006 | Four brothers from Parma grew potatoes, dug a hole full of river stones with a team of horses, and put up a hotel. Some of the people who took a room there stayed more than twenty years. |
+| The Park Wedding Chapel | 1956 to 2007 | Reno's first chapel built just for weddings, with a green bell, a yellow door, and pink bows on the pews. One of the ministers had been a star of the silent movies. |
+| Fitzgeralds | 1976 to 2008 | A leprechaun laughing inside the front door, a forest upstairs, a bridge over the trains, and a piece of Blarney Castle on the corner that you could rub on your way by. |
+| Virginia Street Bridge | 1905 to 2015 | Two arches, iron lamps, a streetcar, high water, and the rail where people said the wedding rings went over. |
+| Carnegie Library | 1904 to 1931 | A small white building with a door like a temple and a stone shell on every corner. A lawyer wrote a letter and got it for the town. |
+| Old City Hall | 1907 to the 1960s | A clock tower over First and Center, a dungeon in the basement, and the night a piece of timber went through the clock. |
+| Majestic Theatre | 1910 to 1974 | Bernhardt on the stage, the good seats upstairs, and three curtains that opened one after another. |
+| Masonic Hall and Reno Mercantile | 1872 to 2019 | A ball until four in the morning, a grocery with rolling ladders, and a lead box in the cornerstone. |
+| The Golden Hotel | 1905 to 1966 | Two hundred and fifty rooms, the Bank Club at one end, sixty seats in the coffee shop, and later on a showroom where the curtain was made of rain. |
 
 ## Look at it on your own computer
 

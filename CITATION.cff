@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If this archive helps your work, please cite it, and cite the photographers and libraries named beside each picture."
+title: "Reno's Lost Buildings and the Nevada Time Machine"
+type: dataset
+authors:
+  - family-names: Orcutt
+    given-names: Jarret
+url: "https://jarretaorcutt.github.io/lost-reno/"
+abstract: "A personal, independent project by Jarret Orcutt: a work of history, nostalgia and remembrance that rebuilds the lost places of Reno and Nevada and keeps the memory of their times. Not connected with any owner, brand, employer, agency or family. Nobody makes money from it."
+keywords:
+  - Nevada history
+  - Reno
+  - Sparks
+  - ghost towns
+  - lost buildings
+  - 3D reconstruction

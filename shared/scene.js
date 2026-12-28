@@ -8,6 +8,7 @@ import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {createEdge} from './edge.js';
 
 const HERE = new URL('.', import.meta.url).href;
 // model metres: x and y on the ground, z up
@@ -72,7 +73,8 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
   });
   scene.add(model);
   // a place with two lives keeps both in one model: a view's hide says which parts are not there yet, or no longer
-  let era; const setEra = h => { h ??= ''; if (h === era) return; era = h; const r = h && new RegExp('^(' + h + ')'); model.traverse(o => { if (!o.isMesh && o.parent && /^\w+$/.test(o.name)) o.visible = !(r && r.test(o.name)); }); renderer.shadowMap.needsUpdate = true; };
+  let era; const setEra = h => { h ??= ''; if (h === era) return; era = h; const r = h && new RegExp('^(' + h + ')'); model.traverse(o => { if (!o.isMesh && o.parent && /^\w+$/.test(o.name)) o.visible = !(r && r.test(o.name)); }); renderer.shadowMap.needsUpdate = true; stale = true; };
+  let edge = null, stale = false; const good = new THREE.Vector3(), goodAim = new THREE.Vector3(); let was = false;
 
   const target = new THREE.WebGLRenderTarget(4, 4, {type: THREE.HalfFloatType, samples: 4});
   const composer = new EffectComposer(renderer, target), bloom = new UnrealBloomPass(new THREE.Vector2(256, 256), .6, .5, 1);
@@ -94,7 +96,10 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
     go(name, instant = still) {
       const v = VIEWS[name]; if (!v) return; const swap = () => setEra(v.hide); const wide = camera.aspect < 1 ? 1 + (1 - camera.aspect) * .75 : 1;
       const to = camera.aspect < 1 && v.tall ? v.tall : v.to, at = to.clone().add(v.at.clone().sub(to).multiplyScalar(wide)); at.y = v.tall ? v.at.y : Math.max(floor + 1.4, at.y); if (camera.aspect < 1 && v.slim) at.copy(v.slim);
-      if (instant) { swap(); camera.position.copy(at); aim.copy(to); move = null; } else move = {p0: camera.position.clone(), a0: aim.clone(), p1: at, a1: to.clone(), t: 0, swap};
+      if (instant) { swap(); camera.position.copy(at); aim.copy(to); move = null; } else { // rise over any building between here and there
+        let lift = Math.min(14, camera.position.distanceTo(at) * .10); const q = new THREE.Vector3(); if (edge) for (let i = 1; i < 48; i++) { const t = i / 48, w = Math.sin(t * Math.PI); q.lerpVectors(camera.position, at, t); if (w > .3) lift = Math.max(lift, Math.min(55, (edge.roof(q) + 1 - q.y) / w)); }
+        move = {p0: camera.position.clone(), a0: aim.clone(), p1: at, a1: to.clone(), t: 0, swap, lift}; was = false;
+      }
       home.copy(at); if (orbit && instant) orbit.target.copy(aim); if (instant) { camera.lookAt(aim); api.render(); }
     },
     project(p) { const q = p.clone().project(camera); return {x: (q.x + 1) / 2 * canvas.clientWidth, y: (1 - q.y) / 2 * canvas.clientHeight, front: q.z < 1, near: camera.position.distanceTo(p)}; },
@@ -106,9 +111,24 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
     }
   };
   api.resize(); api.go(view, true);
+  // walk up to a wall, never through it: come in closer first, and if there is no room, stay where you were
+  const spot = new THREE.Vector3();
+  const keepOut = () => {
+    if (!edge || move) return; if (stale) { edge.build(); stale = false; }
+    const c = camera.position;
+    if (edge.inside(c)) {
+      if (!was) return; // it started in here, so let it out
+      let ok = false; const d = c.distanceTo(orbit.target);
+      for (let k = 1; k <= 24 && !ok; k++) { spot.lerpVectors(c, orbit.target, k * .025); if (spot.distanceTo(orbit.target) < Math.min(d, 4)) break; ok = !edge.inside(spot); }
+      if (ok && spot.distanceTo(good) < 6) c.copy(spot); else { c.copy(good); orbit.target.copy(goodAim); }
+      camera.lookAt(orbit.target);
+    }
+    good.copy(c); goodAim.copy(orbit.target); was = true;
+  };
   if (controls) {
+    try { edge = createEdge(renderer, scene, model, mid, Math.min(260, (cfg.maxDistance || 70) + R), Object.values(VIEWS).map(v => v.at)); api.edge = edge; api.resize(); } catch (x) { console.warn(x); }
     orbit = new OrbitControls(camera, canvas); Object.assign(orbit, {enableDamping: !still, dampingFactor: .08, minDistance: 2.5, maxDistance: cfg.maxDistance || 70, maxPolarAngle: 1.555, zoomSpeed: .7}); orbit.target.copy(aim);
-    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(floor + .4, orbit.target.y); camera.position.y = Math.max(floor + .9, camera.position.y); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
+    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(floor + .4, orbit.target.y); camera.position.y = Math.max(floor + .9, camera.position.y); keepOut(); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
     // inside a page: the wheel scrolls the page until the model is clicked, and a vertical swipe still scrolls
     if (inPage) { orbit.enableZoom = false; canvas.style.touchAction = 'pan-y'; canvas.addEventListener('pointerdown', () => orbit.enableZoom = true); canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') orbit.enableZoom = false; }); }
   }
@@ -116,7 +136,7 @@ export async function createScene(canvas, cfg, {time = 'day', view, controls = f
   const frame = now => {
     raf = 0; if (!visible) return; const dt = Math.min(.05, (now - last) / 1000 || 0); last = now; tick += dt;
     if (move) {
-      move.t = Math.min(1, move.t + dt / 2.4); const e = move.t * move.t * (3 - 2 * move.t); if (e > .5) move.swap(); camera.position.lerpVectors(move.p0, move.p1, e); camera.position.y += Math.sin(e * Math.PI) * Math.min(14, move.p0.distanceTo(move.p1) * .10); aim.lerpVectors(move.a0, move.a1, e);
+      move.t = Math.min(1, move.t + dt / 2.4); const e = move.t * move.t * (3 - 2 * move.t); if (e > .5) move.swap(); camera.position.lerpVectors(move.p0, move.p1, e); camera.position.y += Math.sin(e * Math.PI) * move.lift; aim.lerpVectors(move.a0, move.a1, e);
       if (orbit) orbit.target.copy(aim); camera.lookAt(aim); if (move.t >= 1) move = null;
     } else if (orbit) orbit.update();
     else if (drift && !still) { camera.position.set(home.x + Math.sin(tick * .11) * (cfg.drift ?? 1.4), home.y + Math.sin(tick * .17) * .25 * (cfg.drift ?? 1.4), home.z + Math.sin(tick * .09) * .85 * (cfg.drift ?? 1.4)); camera.lookAt(aim); }

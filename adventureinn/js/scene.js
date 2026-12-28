@@ -7,6 +7,7 @@ import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {createEdge} from '../../shared/edge.js';
 
 const BASE = new URL('..', import.meta.url).href;
 // lodge(x, y, height): metres measured from the lodge's north-west corner. aerial(px, py, height): pixels on the 2010 aerial.
@@ -93,6 +94,7 @@ export async function createScene(canvas, {time = 'night', view = 'street', cont
   composer.addPass(new RenderPass(scene, camera)); composer.addPass(bloom); composer.addPass(new OutputPass());
 
   const aim = new THREE.Vector3(), home = new THREE.Vector3();
+  let edge = null, stale = false, was = false;
   let orbit = null, current = 'night', move = null, tick = 0, visible = true, raf = 0, last = 0;
   const api = {
     camera, scene, renderer, VIEWS,
@@ -107,7 +109,10 @@ export async function createScene(canvas, {time = 'night', view = 'street', cont
     go(name, instant = still) {
       const v = VIEWS[name]; if (!v) return; const wide = camera.aspect < 1 ? 1 + (1 - camera.aspect) * .75 : 1;
       const to = camera.aspect < 1 && v.tall ? v.tall : v.to, at = to.clone().add(v.at.clone().sub(to).multiplyScalar(wide)); at.y = v.tall ? v.at.y : Math.max(1.4, at.y);
-      if (instant) { camera.position.copy(at); aim.copy(to); move = null; } else move = {p0: camera.position.clone(), a0: aim.clone(), p1: at, a1: to.clone(), t: 0};
+      if (instant) { camera.position.copy(at); aim.copy(to); move = null; } else { // rise over any building between here and there
+        let lift = Math.min(14, camera.position.distanceTo(at) * .10); const q = new THREE.Vector3(); if (edge) for (let i = 1; i < 48; i++) { const t = i / 48, w = Math.sin(t * Math.PI); q.lerpVectors(camera.position, at, t); if (w > .3) lift = Math.max(lift, Math.min(55, (edge.roof(q) + 1 - q.y) / w)); }
+        move = {p0: camera.position.clone(), a0: aim.clone(), p1: at, a1: to.clone(), t: 0, lift}; was = false;
+      }
       home.copy(at); if (orbit && instant) orbit.target.copy(aim); if (instant) { camera.lookAt(aim); api.render(); }
     },
     project(p) { const q = p.clone().project(camera); return {x: (q.x + 1) / 2 * canvas.clientWidth, y: (1 - q.y) / 2 * canvas.clientHeight, front: q.z < 1, near: camera.position.distanceTo(p)}; },
@@ -119,16 +124,32 @@ export async function createScene(canvas, {time = 'night', view = 'street', cont
     }
   };
   api.resize(); api.go(view, true);
+  const good = new THREE.Vector3(), goodAim = new THREE.Vector3();
+  // walk up to a wall, never through it: come in closer first, and if there is no room, stay where you were
+  const spot = new THREE.Vector3();
+  const keepOut = () => {
+    if (!edge || move) return; if (stale) { edge.build(); stale = false; }
+    const c = camera.position;
+    if (edge.inside(c)) {
+      if (!was) return; // it started in here, so let it out
+      let ok = false; const d = c.distanceTo(orbit.target);
+      for (let k = 1; k <= 24 && !ok; k++) { spot.lerpVectors(c, orbit.target, k * .025); if (spot.distanceTo(orbit.target) < Math.min(d, 4)) break; ok = !edge.inside(spot); }
+      if (ok && spot.distanceTo(good) < 6) c.copy(spot); else { c.copy(good); orbit.target.copy(goodAim); }
+      camera.lookAt(orbit.target);
+    }
+    good.copy(c); goodAim.copy(orbit.target); was = true;
+  };
   if (controls) {
+    try { edge = createEdge(renderer, scene, model, new THREE.Vector3(0, 0, 0), 224, Object.values(VIEWS).map(v => v.at || v)); api.edge = edge; api.resize(); } catch (x) { console.warn(x); }
     orbit = new OrbitControls(camera, canvas); Object.assign(orbit, {enableDamping: !still, dampingFactor: .08, minDistance: 3, maxDistance: 190, maxPolarAngle: 1.555, zoomSpeed: .7}); orbit.target.copy(aim);
-    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(.4, orbit.target.y); camera.position.y = Math.max(.9, camera.position.y); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
+    orbit.addEventListener('start', () => move = null); orbit.addEventListener('change', () => { orbit.target.y = Math.max(.4, orbit.target.y); camera.position.y = Math.max(.9, camera.position.y); keepOut(); if (still) api.render(); }); orbit.update(); canvas.tabIndex = 0; orbit.listenToKeyEvents(canvas); orbit.keyPanSpeed = 24;
   }
   api.setTime(time);
   const frame = now => {
     raf = 0; if (!visible) return; const dt = Math.min(.05, (now - last) / 1000 || 0); last = now; tick += dt;
     if (wheel && !still) wheel.rotateZ(-dt * .32);
     if (move) {
-      move.t = Math.min(1, move.t + dt / 2.4); const e = move.t * move.t * (3 - 2 * move.t); camera.position.lerpVectors(move.p0, move.p1, e); camera.position.y += Math.sin(e * Math.PI) * Math.min(14, move.p0.distanceTo(move.p1) * .10); aim.lerpVectors(move.a0, move.a1, e);
+      move.t = Math.min(1, move.t + dt / 2.4); const e = move.t * move.t * (3 - 2 * move.t); camera.position.lerpVectors(move.p0, move.p1, e); camera.position.y += Math.sin(e * Math.PI) * move.lift; aim.lerpVectors(move.a0, move.a1, e);
       if (orbit) orbit.target.copy(aim); camera.lookAt(aim); if (move.t >= 1) move = null;
     } else if (orbit) orbit.update();
     else if (drift && !still) { camera.position.set(home.x + Math.sin(tick * .11) * 2.2, home.y + Math.sin(tick * .17) * .35, home.z + Math.sin(tick * .09) * 3.4); camera.lookAt(aim); }
