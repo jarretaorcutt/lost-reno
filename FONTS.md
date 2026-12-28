@@ -33,6 +33,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Libre Franklin Thin**. Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)  
 - **Limelight**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Limelight. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Lobster**. Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name "Lobster".  
+- **Molle**. Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Molle"  
 - **Old Standard TT**. Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)  
 - **Oswald**. Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)  
 - **Overpass**. Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)  
