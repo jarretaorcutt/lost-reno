@@ -25,6 +25,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Federo**. Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org. All rights reserved.  
 - **Figtree Light**. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)  
 - **Graduate**. Copyright 2012 The Graduate Project Authors (https://github.com/etunni/graduate) with Reserved Font Name "Graduate"  
+- **Holtwood One SC**. Copyright 2011 The Holtwood Project Authors (https://github.com/googlefonts/HoltwoodFont)  
 - **IM FELL English**. © 2007 Igino Marini (www.iginomarini.com) With Reserved Font Name IM FELL English Roman  
 - **Josefin Sans Thin**. Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".  
 - **Jost**. Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)  
@@ -41,6 +42,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Pirata One**. Copyright (c) 2012, Rodrigo Fuenzalida, Nicolas Massi (www.taip.com.ar / abc.taip.com.ar), with Reserved Font Name 'Pirata'  
 - **Playball**. Copyright 2011 The Playball Project Authors (https://github.com/googlefonts/play-ball)  
 - **Righteous**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"  
+- **Rokkitt SemiBold**. Copyright 2016 The Rokkit Project Authors (https://github.com/googlefonts/RokkittFont)  
 - **Rye**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Rye. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
 - **Smokum**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
