@@ -2,6 +2,7 @@
 
 The type on these pages comes from open font families. Each stays under its own license: the SIL Open Font License 1.1 (https://openfontlicense.org), except Smokum and Yellowtail, which are under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
 
+- **Abril Fatface**. Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com), with Reserved Font Names "Abril" and "Abril Fatface"  
 - **Alfa Slab One**. Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name "Alfa Slab".  
 - **Archivo Black**. Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)  
 - **Archivo Narrow**. Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)  
@@ -20,6 +21,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Cinzel Decorative**. Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'  
 - **Courier Prime**. Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).  
 - **Domine**. Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)  
+- **Fascinate Inline**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Fascinate Inline"  
 - **Federo**. Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org. All rights reserved.  
 - **Figtree Light**. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)  
 - **Graduate**. Copyright 2012 The Graduate Project Authors (https://github.com/etunni/graduate) with Reserved Font Name "Graduate"  
