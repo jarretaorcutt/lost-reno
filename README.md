@@ -2,7 +2,7 @@
 
 **[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
 
-Thirty-three places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+Thirty-four places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
 ## What this is for
 
@@ -53,6 +53,7 @@ The front page is a street with all seventeen on it. Move the year slider to see
 | Masonic Hall and Reno Mercantile | 1872 to 2019 | A ball until four in the morning, a grocery with rolling ladders, and a lead box in the cornerstone. |
 | The Golden Hotel | 1905 to 1966 | Two hundred and fifty rooms, the Bank Club at one end, sixty seats in the coffee shop, and later on a showroom where the curtain was made of rain. |
 | Eddie's Fabulous 50's | 1987 to 1989 | A casino at Second and Sierra with a drive-in movie on the second floor, where you could sit in the convertible and have a drink. |
+| The Riverboat | 1988 to 1998 | A plain hotel at Second and Sierra with a steamboat built around the outside of it, from a drawing on the back of a keno ticket. |
 | Karl's Silver Club | 1964 to 2015 | The casino on B Street in Sparks where the owner rode the bus and handed everybody a roll of nickels. |
 | Coney Island | 1905 to about 1912 | A lake on the streetcar line between Reno and Sparks, with a swan boat, a dance pavilion and a merry-go-round you pedaled. |
 

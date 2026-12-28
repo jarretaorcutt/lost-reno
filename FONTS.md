@@ -12,6 +12,7 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Barlow Condensed SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Barlow Medium**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Barlow SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
+- **Besley**. Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)  
 - **Bevan**. Copyright 2016 The Bevan Project Authors (https://github.com/googlefonts/BevanFont)  
 - **Bitter Thin**. Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)  
 - **Bowlby One**. Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Names "Bowlby" "Bowlby One" and "Bowlby One SC". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL  
