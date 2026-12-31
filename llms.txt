@@ -45,6 +45,7 @@ Please credit Jarret Orcutt for the archive, and the photographer or library nam
 
 ## Maps, streets and photographs
 
+- [The Rail City! The lost places of Sparks, Nevada](https://jarretaorcutt.github.io/lost-reno/railcity/)
 - [Downtown Reno in old photographs](https://jarretaorcutt.github.io/lost-reno/downtown/)
 - [Reno and Sparks, year by year](https://jarretaorcutt.github.io/lost-reno/map/)
 - [Nevada Ghost Towns Map: the Nevada Time Machine](https://jarretaorcutt.github.io/lost-reno/nevada/)
