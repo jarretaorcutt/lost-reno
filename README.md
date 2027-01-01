@@ -2,7 +2,7 @@
 
 **[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
 
-Fifty-two places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+Fifty-two places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 301 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
 ## What this is for
 
@@ -35,7 +35,7 @@ The 3D models, renderings and films are reconstructions, made by computer with t
 | Ditches and farms | 1861 to the 1970s | Who dug, who farmed, and the fields under the streets |
 | East Fourth Street | 1868 to now | Neon motels, breweries, streetcars, U.S. 40 |
 | The freeway | 1957 to 1974 | The hearings, the route, the houses, the trench |
-| Downtown Reno | 1868 to 1994 | 287 old photographs by street and decade, with the history block by block |
+| Downtown Reno | 1868 to 1994 | 301 old photographs by street and decade, with the history block by block |
 | The map | 1859 to 2024 | Survey plats, the 1868 town plat, city maps of 1920 to 1937 and aerial photographs lined up, with ditches, farms, floods, rails, runways, highways and about a thousand places |
 
 The front page is a street with all seventeen on it. Move the year slider to see which were open.

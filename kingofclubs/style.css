@@ -78,3 +78,5 @@ blockquote{margin:32px 0}blockquote p{font:400 clamp(23px,2.5vw,32px)/1.3 var(--
 @media(max-width:900px){.two.mapside{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.b-bell .btn.on{animation:none}}
 
 h1{font-size:clamp(36px,6.08vw,83px)}h2{font-size:clamp(27px,3.52vw,45px)}.logo{font-size:19px}.side h2{font-size:22px}.time b{font-size:17px}
+.gal{columns:3 300px;column-gap:26px}.gal figure{break-inside:avoid;margin:0 0 30px}.gal img{width:100%;height:auto;display:block;background:var(--shade)}.gal .cap{margin-top:10px}.gal .cap a{display:block;margin-top:4px;opacity:.85}
+@media(max-width:700px){.gal{columns:1}}
