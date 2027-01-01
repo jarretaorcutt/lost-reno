@@ -4,6 +4,7 @@ The type on these pages comes from open font families. Each stays under its own 
 
 - **Abril Fatface**. Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com), with Reserved Font Names "Abril" and "Abril Fatface"  
 - **Alfa Slab One**. Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name "Alfa Slab".  
+- **Andika**. Copyright (c) 2004-2022 SIL International  (http://www.sil.org/)  
 - **Archivo Black**. Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)  
 - **Archivo Narrow**. Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)  
 - **Arvo**. Copyright (c) 2010 Anton Koovit.  
@@ -14,42 +15,60 @@ The type on these pages comes from open font families. Each stays under its own 
 - **Barlow SemiBold**. Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)  
 - **Besley**. Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)  
 - **Bevan**. Copyright 2016 The Bevan Project Authors (https://github.com/googlefonts/BevanFont)  
+- **Bitter**. Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)  
 - **Bitter Thin**. Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)  
 - **Bowlby One**. Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Names "Bowlby" "Bowlby One" and "Bowlby One SC". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL  
 - **Bungee**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
 - **Bungee Inline**. Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)  
+- **Cabin**. Copyright 2018 The Cabin Project Authors (https://github.com/impallari/Cabin.git)  
 - **Caprasimo**. Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).  
+- **Cinzel**. Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)  
 - **Cinzel Decorative**. Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'  
 - **Courier Prime**. Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).  
+- **Crimson Pro**. Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)  
 - **Domine**. Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)  
+- **EB Garamond**. Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)  
 - **Elsie Swash Caps Black**. Copyright (c) 2010-2012, Alejandro Inler (alejandroinler@gmail.com), with Reserved Font Name 'Elsie'  
 - **Fascinate Inline**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Fascinate Inline"  
 - **Federo**. Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org. All rights reserved.  
+- **Figtree**. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)  
 - **Figtree Light**. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)  
+- **Fredericka the Great**. Copyright (c) 2011, Tart Workshop (a DBA of Font Diner, Inc) (www.fontdiner.com),  
 - **Graduate**. Copyright 2012 The Graduate Project Authors (https://github.com/etunni/graduate) with Reserved Font Name "Graduate"  
+- **Grenze**. Copyright 2019, The Grenze Project Authors (https://github.com/Omnibus-Type/Grenze)  
 - **Holtwood One SC**. Copyright 2011 The Holtwood Project Authors (https://github.com/googlefonts/HoltwoodFont)  
 - **IM FELL English**. © 2007 Igino Marini (www.iginomarini.com) With Reserved Font Name IM FELL English Roman  
 - **Josefin Sans Thin**. Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".  
 - **Jost**. Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)  
 - **Kaushan Script**. Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Igino Marini. (www.ikern.com|mail@iginomarini.com), with Reserved Font Name Kaushan Script.  
+- **Kavoon**. Copyright (c) 2011-2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name 'Kavoon'  
 - **Lato**. Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL).  
+- **Libre Caslon Display**. Copyright 2012 The Libre Caslon Display Authors (https://github.com/impallari/Libre-Caslon-Display)  
 - **Libre Caslon Text**. Copyright 2020 The Libre Caslon Text Project Authors (https://github.com/thundernixon/Libre-Caslon)  
 - **Libre Franklin Thin**. Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)  
+- **Lilita One**. Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz),  
 - **Limelight**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Limelight. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Lobster**. Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name "Lobster".  
+- **Merriweather**. Copyright 2020 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4) with Reserved Font Name "Merriweather".  
 - **Molle**. Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Molle"  
+- **Monoton**. Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk),  
+- **Nunito Sans**. Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)  
 - **Old Standard TT**. Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)  
 - **Oswald**. Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)  
 - **Overpass**. Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)  
 - **Pacifico**. Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)  
 - **Pirata One**. Copyright (c) 2012, Rodrigo Fuenzalida, Nicolas Massi (www.taip.com.ar / abc.taip.com.ar), with Reserved Font Name 'Pirata'  
 - **Playball**. Copyright 2011 The Playball Project Authors (https://github.com/googlefonts/play-ball)  
+- **Playfair Display**. Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"  
 - **Righteous**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"  
 - **Rokkitt SemiBold**. Copyright 2016 The Rokkit Project Authors (https://github.com/googlefonts/RokkittFont)  
+- **Rozha One**. Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).  
+- **Rubik**. Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)  
 - **Rye**. Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Rye. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL  
 - **Sancreek**. Copyright 2011 The Sancreek Project Authors (https://github.com/googlefonts/sancreek)  
 - **Smokum**. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
 - **Special Elite**. Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
+- **Spectral**. Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)  
 - **Tilt Neon**. Copyright 2019 The Tilt Project Authors (https://github.com/googlefonts/Tilt-Fonts)  
 - **Ultra**. Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html  
 - **UnifrakturMaguntia**. Copyright (c) 2010 j. 'mach' wust with Reserved Font Name UnifrakturMaguntia. Copyright (c) 2009 Peter Wiegel. This Font Software is licensed under the SIL Open Font License, Version 1.1.  

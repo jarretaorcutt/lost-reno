@@ -1,0 +1,5 @@
+// a bell made of a few falling tones; nobody knows how the real one sounded
+(() => { const b = document.getElementById('bell'), t = document.getElementById('late'), say = ['That is one.', 'Somebody is running.', 'You can hear it in the hay fields.', 'They can hear it in Reno.', 'All right. You are late.']; let a, n = 0;
+  b.onclick = () => { a ??= new (window.AudioContext || window.webkitAudioContext)(); a.resume(); const now = a.currentTime, out = a.createGain(); out.gain.value = .32; out.connect(a.destination);
+    for (const [r, g, d] of [[.5, .5, 7], [1, .7, 5], [1.19, .42, 4], [1.5, .3, 3.2], [2, .42, 2.6], [2.74, .2, 1.6], [3.76, .12, 1]]) { const o = a.createOscillator(), k = a.createGain(); o.frequency.value = 311 * r; k.gain.setValueAtTime(0, now); k.gain.linearRampToValueAtTime(g, now + .006); k.gain.exponentialRampToValueAtTime(.0004, now + d); o.connect(k).connect(out); o.start(now); o.stop(now + d); }
+    b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); t.textContent = say[Math.min(n++, say.length - 1)]; }; })();

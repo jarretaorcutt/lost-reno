@@ -2,7 +2,7 @@
 
 **[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
 
-Thirty-six places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+Fifty-two places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 287 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](nevada/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
 ## What this is for
 
