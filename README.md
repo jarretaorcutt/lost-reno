@@ -2,7 +2,7 @@
 
 **[Open the site](https://jarretaorcutt.github.io/lost-reno/)**
 
-Fifty-two places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 302 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](https://jarretaorcutt.github.io/nevada-time-machine/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
+Fifty-eight places around Reno, Sparks, Carson City and Lake Tahoe that people still talk about, rebuilt in 3D beside the real photographs, with their histories. Beside them, old downtown Reno in 302 photographs, a map of the whole valley with a year slider, and the [Nevada time machine](https://jarretaorcutt.github.io/nevada-time-machine/): the whole state at night, 1841 to now, where every light is a place that has gone dark.
 
 ## What this is for
 
@@ -58,6 +58,12 @@ The front page is a street with all seventeen on it. Move the year slider to see
 | The first Mustang Ranch, Storey County | 1967 to 1999 | The star with seven wings, the gate and the pink sign, the red round room, and how it left by helicopter |
 | Karl's Silver Club | 1964 to 2015 | The casino on B Street in Sparks where the owner rode the bus and handed everybody a roll of nickels. |
 | Coney Island | 1905 to about 1912 | A lake on the streetcar line between Reno and Sparks, with a swan boat, a dance pavilion and a merry-go-round you pedaled. |
+| St. Albans Hotel | 1908 to 2020 | A brick hotel on the corner of Fourth and Virginia, when that was the edge of downtown, with its name in lights on the roof. |
+| Reno Brewing Company | 1903 to 1957, taken down in 1959 | Five stories of brick on East Fourth Street, with the grain at the top and the beer at the bottom. |
+| Reno Elks Home | 1904 to 1957 | Four white columns, a lawn full of trees, and the river at the back door. It stood until the gas explosion of 1957. |
+| Wingfield House | 1907 to 2001 | Dark shingles, white trim, and a porch that ran almost all the way around, up on Court Street above the river. |
+| Silver State Lodge | 1931 to 2005 | Sixteen log cabins and an eight-sided lodge on the old highway, where people came to wait out a divorce. |
+| The Holiday Hotel | 1956 to 1998 | A big green hotel on the river, built with no casino in a town full of them. That lasted about seven months. |
 
 ## Look at it on your own computer
 
